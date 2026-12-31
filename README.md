@@ -33,7 +33,7 @@ I am a **Computer Science & Engineering** undergraduate at **Daffodil Internatio
 | **JurisNova AI** | **AI Governance & Compliance**<br>`Next.js 14` · `TypeScript` · `FastAPI` · `Python` · `LangGraph` · `MCP` · `SQLAlchemy` | Evidence-first multi-agent GRC platform with a 6-agent LangGraph pipeline, citation-grounded RAG (GDPR, ISO 27001, BB ICT v3.0), 5×5 risk matrix, human-in-the-loop review gates, and EN/BN UI. | [Repository](https://github.com/tanvir-piyal-codehub/JurisNova-AI) |
 | **TerraCrop AI** | **AgriTech & Climate Simulator**<br>`React 19` · `TypeScript` · `Express` · `Supabase` · `Phaser 3` · `Leaflet` · `Gemini` | Translates NASA Earth observation data (POWER, SMAP, MODIS, GPM) into 1–5 year crop rotation plans using deterministic MAUT scoring, Cloudflare Turnstile auth, and a 2D Phaser farm simulator. | [Repository](https://github.com/tanvir-piyal-codehub/TeraCrop-AI-) · [Live Demo](https://terracrop-ai.vercel.app/) |
 | **E-Learning Management System** | **Academic Full-Stack Web App**<br>`Java 27` · `Spring Boot` · `Spring Data JPA` · `Thymeleaf` · `MySQL` · `Maven` | Role-based OOP platform for students, instructors, and admins covering course enrollment, lesson progress, quizzes, assignment grading, UML diagrams, and relational data integrity. | [Repository](https://github.com/tanvir-piyal-codehub/E-Learning-Management-System) · [Live Demo](https://e-learning-management-system-production.up.railway.app/) |
-| **Trendy & Bendy Storefront** | **E-Commerce & Pre-Order Engine**<br>`React 19` · `TypeScript` · `Vite` · `Tailwind CSS` · `Express` · `PostgreSQL` | Social-commerce storefront featuring advance deposit breakdowns, live batch countdowns, Bangladesh delivery zones, payment gateway & TrxID verification flows, and RBAC SQL schema with RLS. | [Repository](https://github.com/tanvir-piyal-codehub/trendy-and-bendy-ecom-website) · [Live Demo](https://trendy-and-bendy-ecom-website.vercel.app/) |
+| **Trendy & Bendy Storefront** | **E-Commerce & Pre-Order UI**<br>`React 19` · `TypeScript` · `Vite` · `Tailwind CSS` · `PostgreSQL Schema` | Social-commerce storefront with advance deposit calculations, live batch countdowns, Bangladesh delivery zones, bKash/Nagad/SSLCommerz/TrxID checkout flows, and an RBAC PostgreSQL schema with RLS. | [Repository](https://github.com/tanvir-piyal-codehub/trendy-and-bendy-ecom-website) · [Live Demo](https://trendy-and-bendy-ecom-website.vercel.app/) |
 | **LandSentry** | **CivicTech Fraud Detection (Hackathon)**<br>`JavaScript` · `TypeScript` · `React` · `Vite` · `Web Crypto API` · `PDF.js` | Built for LandTech 2026 (DIU). Flags potential land double-selling, rapid transfer sequences, mutation discrepancies, and document tampering via SHA-256 hashing with an explainable 0–100 risk engine. | [Repository](https://github.com/tanvir-piyal-codehub/-Landsentry-Landtech-Hackathon-DIU-2026) |
 | **Personal Portfolio & C Foundations** | **Web Showcase & Core CS in C**<br>`React` · `TypeScript` · `Tailwind CSS` · `C` · `Dynamic Programming` | Personal developer portfolio alongside foundational C programs: a 2D grid Treasure Hunter game computing optimal paths with DP (`dp[r][c]`) and a `struct`-based order processing CLI. | [Portfolio](https://github.com/tanvir-piyal-codehub/tanvir-portfolio) ([Live](https://tanvir-portfolio-psi.vercel.app)) · [Grid DP](https://github.com/tanvir-piyal-codehub/treasure--hunter--grid--dp) · [Order CLI](https://github.com/tanvir-piyal-codehub/E-Commerce-Order-Processing-System) |
 
@@ -51,20 +51,15 @@ I am a **Computer Science & Engineering** undergraduate at **Daffodil Internatio
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/SQL%20%2F%20PLpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-**Frontend & Interactive UI**
+**Frontend & UI**
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-  <img src="https://img.shields.io/badge/Phaser_3-8B5CF6?style=flat-square" alt="Phaser 3" />
 </p>
 
 **Backend & Databases**
@@ -76,7 +71,6 @@ I am a **Computer Science & Engineering** undergraduate at **Daffodil Internatio
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
 **AI Systems, Tools & Deployment**
@@ -95,15 +89,10 @@ I am a **Computer Science & Engineering** undergraduate at **Daffodil Internatio
 
 ## Language Distribution (By Code Volume)
 
-> Reflects byte-weighted code volume and commit distribution across public repositories — **not** self-assessed proficiency levels.
+> Reflects byte-weighted code volume across public repositories — **not** self-assessed proficiency levels.
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=tanvir-piyal-codehub&theme=github-dark&mode=dark" alt="Repository-weighted language distribution" width="92%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tanvir-piyal-codehub&theme=github_dark" alt="Top Languages by Repository" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tanvir-piyal-codehub&theme=github_dark" alt="Top Languages by Commit" width="48%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=tanvir-piyal-codehub&theme=github-dark&mode=dark" alt="Repository-weighted language distribution" width="94%" />
 </p>
 
 ---
