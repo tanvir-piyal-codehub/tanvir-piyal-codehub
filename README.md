@@ -17,7 +17,7 @@
 
 ## About Me
 
-I am a **Computer Science & Engineering** undergraduate at **Daffodil International University (DIU)** in Dhaka, Bangladesh (`2024 – Present`), focused on turning theoretical CS foundations into practical, well-structured software systems.
+I am a **Computer Science & Engineering** undergraduate at **Daffodil International University (DIU)** in Dhaka, Bangladesh (`2025 – Present`), focused on turning theoretical CS foundations into practical, well-structured software systems.
 
 - **Full-Stack Web Engineering:** Building responsive applications and REST backends with `TypeScript`, `React`, `Next.js`, `Node.js`/`Express`, `Python`/`FastAPI`, and `Java`/`Spring Boot`.
 - **AI & Applied Systems:** Developing multi-agent workflows (`LangGraph`), Model Context Protocol (`MCP`) integrations, grounded RAG pipelines, and domain tools powered by `Google Gemini`.
