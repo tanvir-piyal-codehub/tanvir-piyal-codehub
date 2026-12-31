@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:0f4c81&height=210&section=header&text=Md.%20Tanvir%20Hossain&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=CSE%20Undergraduate%20%E2%80%A2%20Full-Stack%20%26%20AI%20Systems%20Builder&descSize=17&descAlignY=60&descColor=93c5fd&animation=fadeIn" alt="Md. Tanvir Hossain — Header Banner" width="100%" />
+  <img src="./.github/assets/header.svg" alt="Md. Tanvir Hossain — Header Banner" width="100%" />
 </div>
 
 <p align="center">
@@ -161,5 +161,5 @@ I am a **Computer Science & Engineering** undergraduate at **Daffodil Internatio
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c81,50:111827,100:0d1117&height=100&section=footer" alt="Footer Banner" width="100%" />
+  <img src="./.github/assets/footer.svg" alt="Footer Banner" width="100%" />
 </div>
